@@ -4,6 +4,7 @@
 - Önce **TelephonyManager.setPreferredNetworkTypeBitmask** (reflection) denenir (system/privileged ise çalışır).
 - Çalışmazsa root fallback: `settings put global preferred_network_mode{SUBID|2|''}` anahtarlarına yazılır.
 - Arka planda çalışmaz; sadece tile basılınca aktive olur.
+- Evdeyken 2G'ye alarak hem arama alıp hem battery draini önleyebilmek için hızlıca switch amaçlı geliştirilmiştir.
 
 ## Derleme
 - Android Studio → Open → Sync → Build APK(s)
