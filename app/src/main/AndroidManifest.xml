@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:label="QS 2G/4G (SIM2)"
+        android:icon="@drawable/ic_net_4g"
+        android:allowBackup="false"
+        android:supportsRtl="true">
+
+        <service
+            android:name=".NetworkTileService"
+            android:label="2G/4.5G (SIM2)"
+            android:icon="@drawable/ic_net_4g"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+    <!-- Permissions: READ_PHONE_STATE for subId access; MODIFY_PHONE_STATE works only for system/privileged apps -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_PHONE_STATE" tools:ignore="ProtectedPermissions" xmlns:tools="http://schemas.android.com/tools"/>
+
+</manifest>
